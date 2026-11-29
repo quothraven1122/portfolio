@@ -30,15 +30,16 @@ export default function Block({ title, data, variant = "colon" }: BlockType) {
           <li key={index}>
             <h4 className="inline font-semibold mr-[5px]">{item.title}</h4>
             <div className="inline text-primary-500">
-              {variant === "colon" ? (
-                <>
-                  : <TextLink text={item.text} />
-                </>
-              ) : (
-                <>
-                  (<TextLink text={item.text} />)
-                </>
-              )}
+              {item.text &&
+                (variant === "colon" ? (
+                  <>
+                    : <TextLink text={item.text} />
+                  </>
+                ) : (
+                  <>
+                    (<TextLink text={item.text} />)
+                  </>
+                ))}
             </div>
           </li>
         ))}
