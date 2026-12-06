@@ -151,13 +151,13 @@ export function ProjectBlock({
   return (
     <div className="flex flex-col overflow-hidden transition-all md:flex-row ">
       {/*프로젝트 이미지*/}
-      <div className="relative w-full flex-shrink-0 overflow-hidden md:h-auto md:w-3/5 md:mb-2">
+      <div className="relative w-full h-100 flex items-center flex-shrink-0 overflow-hidden md:w-3/5 md:mb-2 bg-primary-300">
         <Image
           src={projectImage}
           alt="프로젝트 이미지"
           width={600}
           height={400}
-          className="h-full w-full object-cover transition-transform duration-500"
+          className="h-full w-full object-contain object-center"
         />
         <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 bg-black/50 text-white">
           <div className="text-7xl font-semibold">{title}</div>

@@ -1,6 +1,6 @@
 export type ProjectLinkType = {
   github: string;
-  publishLink: string;
+  publishLink?: string;
   demoVideo?: string;
   blog?: string;
 };
@@ -32,5 +32,81 @@ export const PROJECTS: ProjectDetailType[] = [
     },
     skills: ["React", "JavaScript", "Swiper", "Storybook", "CSS Modules"],
     projectImage: "/images/projects/snorose.png",
+  },
+  {
+    title: "BrailleEbook",
+    subtitle: "시각 장애인을 위한 이북, 점자이북",
+    isActive: false,
+    startPeriod: "2025.05",
+    endPeriod: "2026.02",
+    teamSize: 3,
+    links: {
+      github: "https://github.com/Braille-Ebook",
+      publishLink:
+        "https://drive.google.com/file/d/1twwN7oRo2nR3UZX5KLLATxIuhNbcQFbY/view",
+      blog: "https://capprojectfactory.tistory.com/category/%EC%9B%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/%EC%A1%B8%EC%9E%91",
+      demoVideo: "https://www.youtube.com/watch?v=CrAolzJ-lkc",
+    },
+    skills: [
+      "React",
+      "React Native",
+      "JavaScript",
+      "TypeScript",
+      "Swiper",
+      "Express",
+      "nodemailer",
+      "passport",
+      "prettier",
+      "axios",
+      "pdfjs-dist",
+      "MySQL",
+      "sequelize",
+      "Android",
+    ],
+    projectImage: "/images/projects/brailleebook.jpg",
+  },
+  {
+    title: "SNACK",
+    subtitle: "원스톱 간식 구매 관리 솔루션 웹사이트",
+    isActive: true,
+    startPeriod: "2026.08",
+    endPeriod: "2026.10",
+    teamSize: 7,
+    links: {
+      github: "https://github.com/quothraven1122/13-2-snack-fe",
+      publishLink: "https://snack.storystore.cloud/",
+      blog: "https://capprojectfactory.tistory.com/category/%EC%9B%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/%EC%BD%94%EB%93%9C%EC%9E%87",
+    },
+    skills: ["Next.js", "TypeScript", "Express"],
+    projectImage: "/images/projects/snack.png",
+  },
+  {
+    title: "Haeksim",
+    subtitle: "필기 PDF에서 학습 요약 숏폼으로",
+    isActive: false,
+    startPeriod: "2025.11",
+    endPeriod: "2025.12",
+    teamSize: 3,
+    links: {
+      github: "https://github.com/Haeksim/Haeksim_Noonsongi",
+      demoVideo: "https://youtu.be/WzeuTtp_xtg",
+    },
+    skills: ["React", "Gemini API"],
+    projectImage: "/images/projects/haeksim.png",
+  },
+  {
+    title: "SNAKE",
+    subtitle: "2P 뱀 게임",
+    isActive: true,
+    startPeriod: "2026.08",
+    endPeriod: "2026.10",
+    teamSize: 1,
+    links: {
+      github: "https://github.com/quothraven1122/javascript-snake-game",
+      publishLink: "https://javascript-snake-game-snake.vercel.app/",
+      blog: "https://capprojectfactory.tistory.com/82",
+    },
+    skills: ["React", "Express", "Websocket"],
+    projectImage: "/images/projects/snake.png",
   },
 ];

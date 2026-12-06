@@ -7,7 +7,7 @@ export default function Projects() {
       title="Projects"
       subtitle="프로젝트의 상세 과정과 결과를 확인해 보세요."
       content={
-        <div className="relative md:w-[75%] md:m-auto">
+        <div className="relative flex flex-col gap-10 md:w-[75%] md:m-auto">
           {PROJECTS.map((item, index) => (
             <ProjectBlock
               key={index}
