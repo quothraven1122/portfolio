@@ -12,13 +12,11 @@ export default function Home() {
   return (
     <>
       <Navigation />
-      <div className="flex flex-col gap-[100px]">
-        <Introduction />
-        <div>
-          <About />
-          <Education />
-          <Projects />
-        </div>
+      <Introduction />
+      <div className="flex flex-col gap-[100px] pt-[var(--navigation-height)]">
+        <About />
+        <Education />
+        <Projects />
       </div>
     </>
   );

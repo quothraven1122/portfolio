@@ -1,6 +1,7 @@
 export type ProfileType = {
   title: string;
   text: string;
+  link?: string;
 };
 
 export type TechStackType = {
@@ -8,23 +9,27 @@ export type TechStackType = {
   text: string[];
 };
 
-export type ProjectType = {
+export type CertificationType = {
   title: string;
   text: string;
+  link?: string;
 };
 
 export const PROFILE: ProfileType[] = [
   {
     title: "Email",
     text: "mnevermore1122@gmail.com",
+    link: "mnevermore1122@gmail.com",
   },
   {
     title: "Github",
     text: "https://github.com/quothraven1122",
+    link: "https://github.com/quothraven1122",
   },
   {
     title: "Blog",
     text: "https://mnevermore1122.tistory.com",
+    link: "https://mnevermore1122.tistory.com",
   },
 ];
 
@@ -43,25 +48,25 @@ export const TECHSTACK: TechStackType[] = [
   },
 ];
 
-export const PROJECTS: ProjectType[] = [
+export const CERTIFICATIONS: CertificationType[] = [
   {
-    title: "SNOROSE",
-    text: "2024.03.29 ~ 현재 (프런트엔드)",
+    title: "정보처리기사",
+    text: "2026.09.11",
+    link: "/pdfs/EngineerInfoProcessing.pdf",
   },
   {
-    title: "SNACK",
-    text: "2026.08.26 ~ 현재 (풀스택)",
+    title: "SQLD",
+    text: "2026.09.11",
+    link: "/pdfs/English.pdf",
   },
   {
-    title: "BrailleEbook",
-    text: "2025.05.14 ~ 2026.02.24 (풀스택 및 팀장)",
+    title: "TOEIC - 990",
+    text: "2026.02.28",
+    link: "/pdfs/English.pdf",
   },
   {
-    title: "Haeksim",
-    text: "2025.11.09 ~ 2025.12.18 (프런트엔드 및 AI 파이프라인 제작 참여)",
-  },
-  {
-    title: "기타 개인 프로젝트들",
-    text: "",
+    title: "OPIC - IH",
+    text: "2026.09.05",
+    link: "/pdfs/English.pdf",
   },
 ];
