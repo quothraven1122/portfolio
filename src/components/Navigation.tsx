@@ -1,8 +1,10 @@
 import Image from "next/image";
 import { downloadPdf } from "@/libraries/downloadPdf";
 import { ScrollProgressBar } from "@/components";
+import { useLanguage } from "@/stores";
 
 export default function Navigation() {
+  const { switchLanguage } = useLanguage();
   return (
     <nav className="fixed inset-x-0 top-0 z-50 ">
       <ScrollProgressBar />
@@ -18,10 +20,30 @@ export default function Navigation() {
           <a href="#projects">Projects</a>
         </div>
         <div
-          onClick={downloadPdf}
-          className="p-2 rounded-md hover:bg-primary-200 cursor-pointer transition-colors"
+          onClick={() => {
+            switchLanguage();
+          }}
+          className="h-full flex gap-2 items-center"
         >
-          <Image width={18} height={18} src="/icons/pdf.svg" alt="pdf 아이콘" />
+          <div className="w-fit h-fit p-2 rounded-md border border-primary-200 hover:bg-primary-200 cursor-pointer transition-colors">
+            <Image
+              width={18}
+              height={18}
+              src="/icons/language.png"
+              alt="pdf 아이콘"
+            />
+          </div>
+          <div
+            onClick={downloadPdf}
+            className="w-fit h-fit p-2 rounded-md border border-primary-200 hover:bg-primary-200 cursor-pointer transition-colors"
+          >
+            <Image
+              width={18}
+              height={18}
+              src="/icons/pdf.svg"
+              alt="pdf 아이콘"
+            />
+          </div>
         </div>
       </div>
     </nav>
