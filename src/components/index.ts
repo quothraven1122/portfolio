@@ -10,4 +10,5 @@ export { default as Footer } from "./sections/Footer";
 export { default as Block } from "./Block";
 export { default as Navigation } from "./Navigation";
 export { default as ScrollToTop } from "./ScrollToTop";
+export { default as ScrollProgressBar } from "./ScrollProgressBar";
 export * from "./Tag";
