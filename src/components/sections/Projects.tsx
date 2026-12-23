@@ -24,7 +24,6 @@ export default function Projects() {
           ))}
         </div>
       }
-      className="py-[20px]"
     />
   );
 }

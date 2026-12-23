@@ -1,0 +1,11 @@
+//section들
+export * from "./sections/Block";
+export { default as Education } from "./sections/Education";
+export { default as About } from "./sections/About";
+export { default as Projects } from "./sections/Projects";
+export { default as Introduction } from "./sections/Introduction";
+
+//공통 컴포넌트
+export { default as Block } from "./Block";
+export { default as Navigation } from "./Navigation";
+export * from "./Tag";

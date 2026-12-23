@@ -19,9 +19,7 @@ type TimelineProps = {
 };
 
 export function Section({ className, children }: SectionProps) {
-  return (
-    <section className={cn("min-h-screen", className)}>{children}</section>
-  );
+  return <section className={className}>{children}</section>;
 }
 
 export function SectionBlock({
