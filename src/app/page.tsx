@@ -7,6 +7,7 @@ import {
   Projects,
   Navigation,
   ScrollToTop,
+  Footer,
 } from "@/components";
 import { useAppearanceObserver } from "@/hooks";
 
@@ -19,11 +20,12 @@ export default function Home() {
     <>
       <Navigation />
       <Introduction observerRef={targetRef} />
-      <div className="flex flex-col gap-[100px] pt-[var(--navigation-height)]">
+      <div className="flex flex-col gap-25 pt-[var(--navigation-height)]">
         <About />
         <Education />
         <Projects />
       </div>
+      <Footer />
       {!isScrollToTopAppearing && <ScrollToTop />}
     </>
   );
