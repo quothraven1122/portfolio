@@ -11,6 +11,12 @@ export default function Navigation() {
           Available for work
           <div className="animate-ripple h-2 w-2 rounded-full bg-green-500"></div>
         </div>
+        <div className="hidden text-[12px] text-primary-400 cursor-pointer md:flex md:gap-8">
+          <a href="#introduction">Introduction</a>
+          <a href="#about">About</a>
+          <a href="#education">Education</a>
+          <a href="#projects">Projects</a>
+        </div>
         <div
           onClick={downloadPdf}
           className="p-2 rounded-md hover:bg-primary-200 cursor-pointer transition-colors"

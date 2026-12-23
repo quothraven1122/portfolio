@@ -4,11 +4,8 @@ import { Tag, TagGroup, ActiveTag, WebsiteTag } from "../Tag";
 import { ContentType } from "@/constants/education";
 import { ProjectDetailType, ProjectLinkKey } from "@/constants/projects";
 
-type SectionProps = {
-  className?: string;
-  children: React.ReactNode;
-};
 type SectionBlockType = {
+  id?: string;
   title: string;
   subtitle: string;
   content: React.ReactNode;
@@ -18,24 +15,24 @@ type TimelineProps = {
   children: React.ReactNode;
 };
 
-export function Section({ className, children }: SectionProps) {
-  return <section className={className}>{children}</section>;
-}
-
 export function SectionBlock({
+  id,
   title,
   subtitle,
   content,
   className,
 }: SectionBlockType) {
   return (
-    <Section className={cn("px-[25px] md:w-[1300px] m-auto", className)}>
+    <section
+      id={id}
+      className={cn("px-[25px] md:w-[1300px] m-auto", className)}
+    >
       <div className="text-center">
         <h2 className="text-[30px]">{title}</h2>
         <h3 className="text-primary-500">{subtitle}</h3>
       </div>
       <div className="mt-[40px]">{content}</div>
-    </Section>
+    </section>
   );
 }
 

@@ -8,6 +8,7 @@ type IntroductionProps = {
 export default function Introduction({ observerRef }: IntroductionProps) {
   return (
     <div
+      id="introduction"
       ref={observerRef}
       className="relative h-screen flex flex-col justify-center items-center"
     >
@@ -24,7 +25,7 @@ export default function Introduction({ observerRef }: IntroductionProps) {
         width={25}
         height={25}
         alt="chevron icon"
-        className="absolute bottom-2"
+        className="absolute bottom-2 animate-bounce"
       />
     </div>
   );

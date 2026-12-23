@@ -1,11 +1,14 @@
 import Image from "next/image";
-import { Block, Section, TagGroup } from "@/components";
+import { Block, TagGroup } from "@/components";
 import { PROFILE, TECHSTACK, CERTIFICATIONS } from "../../constants/profile";
 import { downloadPdf } from "@/libraries/downloadPdf";
 
 export default function About() {
   return (
-    <Section className="w-fit m-auto px-[25px] md:w-[1000px]">
+    <section
+      id="about"
+      className="w-fit m-auto px-[25px] pt-[80px] scroll-mt-25 md:w-[1000px]"
+    >
       <div className="relative flex flex-col gap-[20px] mb-[5px] sm:flex-row">
         <div className="flex-col mt-25 sm:mt-0">
           <header>PORTFOLIO - 웹 풀스택 개발자</header>
@@ -42,6 +45,6 @@ export default function About() {
           variant="parentheses"
         />
       </div>
-    </Section>
+    </section>
   );
 }
