@@ -147,7 +147,7 @@ export function ProjectBlock({
   projectImage,
 }: ProjectDetailType) {
   return (
-    <div className="flex flex-col overflow-hidden rounded-[20px] shadow-sm transition-all hover:shadow-lg md:flex-row">
+    <div className="flex flex-col overflow-hidden rounded-[20px] shadow-sm transition-all cursor-pointer hover:shadow-lg md:flex-row">
       {/*프로젝트 이미지*/}
       <div className="relative w-full h-100 flex items-center flex-shrink-0 overflow-hidden rounded-[20px] md:rounded-r-none md:w-3/5 bg-primary-300">
         <Image

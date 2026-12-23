@@ -8,4 +8,5 @@ export { default as Introduction } from "./sections/Introduction";
 //공통 컴포넌트
 export { default as Block } from "./Block";
 export { default as Navigation } from "./Navigation";
+export { default as ScrollToTop } from "./ScrollToTop";
 export * from "./Tag";
