@@ -7,7 +7,7 @@ export default function Education() {
       title="Education"
       subtitle="끊임없는 학습과 도전을 통해 개발자로서 한 걸음씩 성장하고 있습니다."
       content={
-        <div className="relative lg:w-[80%] lg:m-auto">
+        <div className="relative">
           <Timeline>
             {EDUCATION.map((item, index) => (
               <ContentItem

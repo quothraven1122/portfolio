@@ -5,8 +5,8 @@ import { downloadPdf } from "@/libraries/downloadPdf";
 
 export default function About() {
   return (
-    <Section className="w-fit p-[35px] m-auto">
-      <div className="relative flex flex-col justify-center gap-[15px] mb-[5px] sm:flex-row">
+    <Section className="w-fit m-auto px-[25px] md:w-[1000px]">
+      <div className="relative flex flex-col gap-[20px] mb-[5px] sm:flex-row">
         <div className="flex-col mt-25 sm:mt-0">
           <header>PORTFOLIO - 웹 풀스택 개발자</header>
           <h1 className="text-[40px] font-bold">정민주</h1>

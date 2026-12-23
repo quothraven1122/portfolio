@@ -29,7 +29,7 @@ export function SectionBlock({
   className,
 }: SectionBlockType) {
   return (
-    <Section className={className}>
+    <Section className={cn("px-[25px] md:w-[1300px] m-auto", className)}>
       <div className="text-center">
         <h2 className="text-[30px]">{title}</h2>
         <h3 className="text-primary-500">{subtitle}</h3>
@@ -78,10 +78,10 @@ export function ContentBlock({
         </div>
       </div>
       <div>
-        <h6 className="text-[14px] pb-[5px]">주요 성과 및 활동</h6>
+        <h6 className="text-[16px] pb-[5px]">주요 성과 및 활동</h6>
         <ul className="list-disc pl-5 space-y-[5px]">
           {content.map((item, index) => (
-            <li key={index} className="text-[12px]">
+            <li key={index} className="text-[14px]">
               {item.list}
             </li>
           ))}
@@ -147,9 +147,9 @@ export function ProjectBlock({
   projectImage,
 }: ProjectDetailType) {
   return (
-    <div className="flex flex-col overflow-hidden transition-all md:flex-row ">
+    <div className="flex flex-col overflow-hidden rounded-[20px] shadow-sm transition-all hover:shadow-lg md:flex-row">
       {/*프로젝트 이미지*/}
-      <div className="relative w-full h-100 flex items-center flex-shrink-0 overflow-hidden md:w-3/5 md:mb-2 bg-primary-300">
+      <div className="relative w-full h-100 flex items-center flex-shrink-0 overflow-hidden rounded-[20px] md:rounded-r-none md:w-3/5 bg-primary-300">
         <Image
           src={projectImage}
           alt="프로젝트 이미지"
