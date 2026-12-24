@@ -57,7 +57,7 @@ export const CERTIFICATIONS: CertificationType[] = [
   {
     title: "SQLD",
     text: "2026.09.11",
-    link: "/pdfs/English.pdf",
+    link: "/pdfs/SQLD.pdf",
   },
   {
     title: "TOEIC - 990",
