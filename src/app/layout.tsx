@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Montserrat, Noto_Sans_KR } from "next/font/google";
+import ProjectDetailModal from "@/components/ProjectDetailModal";
 import "./globals.css";
 
 const montserrat = Montserrat({
@@ -24,7 +25,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="ko"
       className={`${montserrat.variable} ${notoSansKR.variable} h-full antialiased break-normal break-keep`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        {children}
+        <ProjectDetailModal />
+      </body>
     </html>
   );
 }
