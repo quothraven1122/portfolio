@@ -2,11 +2,12 @@
 
 import { useEffect } from "react";
 import { useModal } from "@/stores";
-import { XIcon } from "@/components";
+import { XIcon, NotionContent } from "@/components";
 
 export default function ProjectDetailModal() {
   const isOpen = useModal((state) => state.isOpen);
   const closeModal = useModal((state) => state.closeModal);
+  const notionPageId = useModal((state) => state.notionPageId);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -17,16 +18,18 @@ export default function ProjectDetailModal() {
     };
   }, [isOpen]);
 
-  if (!isOpen) return null;
+  if (!isOpen || !notionPageId) return null;
 
   return (
     <div className="w-screen h-screen fixed z-[100] bg-primary-600/50">
-      <XIcon
-        size={25}
-        onClick={closeModal}
-        className="absolute top-10 right-12"
-      />
-      <div></div>
+      <div className="relative mx-auto min-h-screen bg-white px-15 py-15 lg:rounded-[20px] lg:mt-5 lg:w-[80%] animate-slide-up">
+        <XIcon
+          size={25}
+          onClick={closeModal}
+          className="absolute top-5 right-5"
+        />
+        <NotionContent pageId={notionPageId} />
+      </div>
     </div>
   );
 }

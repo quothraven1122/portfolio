@@ -15,4 +15,5 @@ export { default as Navigation } from "./Navigation";
 export { default as ScrollToTop } from "./ScrollToTop";
 export { default as ScrollProgressBar } from "./ScrollProgressBar";
 export { default as ProjectDetailModal } from "./ProjectDetailModal";
+export { default as NotionContent } from "./NotionContent";
 export * from "./Tag";

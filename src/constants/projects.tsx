@@ -3,6 +3,7 @@ export type ProjectLinkType = {
   publishLink?: string;
   demoVideo?: string;
   blog?: string;
+  notion: string;
 };
 export type ProjectLinkKey = keyof ProjectLinkType;
 export type ProjectDetailType = {
@@ -29,6 +30,7 @@ export const PROJECTS: ProjectDetailType[] = [
       github: "https://github.com/snorose/snorose-front",
       publishLink: "https://www.snorose.com/",
       blog: "https://capprojectfactory.tistory.com/category/%EC%9B%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/%EC%8A%A4%EB%85%B8%EB%A1%9C%EC%A6%88",
+      notion: "44020e9e-d98f-80be-aecb-f7e41286b227",
     },
     skills: ["React", "JavaScript", "Swiper", "Storybook", "CSS Modules"],
     projectImage: "/images/projects/snorose.png",
@@ -46,6 +48,7 @@ export const PROJECTS: ProjectDetailType[] = [
         "https://drive.google.com/file/d/1twwN7oRo2nR3UZX5KLLATxIuhNbcQFbY/view",
       blog: "https://capprojectfactory.tistory.com/category/%EC%9B%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/%EC%A1%B8%EC%9E%91",
       demoVideo: "https://www.youtube.com/watch?v=CrAolzJ-lkc",
+      notion: "44020e9e-d98f-80da-bd91-d8131bec30df",
     },
     skills: [
       "React",
@@ -76,6 +79,7 @@ export const PROJECTS: ProjectDetailType[] = [
       github: "https://github.com/quothraven1122/13-2-snack-fe",
       publishLink: "https://snack.storystore.cloud/",
       blog: "https://capprojectfactory.tistory.com/category/%EC%9B%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/%EC%BD%94%EB%93%9C%EC%9E%87",
+      notion: "44020e9e-d98f-8056-92e2-f86d9ef051d3",
     },
     skills: ["Next.js", "TypeScript", "Express"],
     projectImage: "/images/projects/snack.png",
@@ -90,6 +94,7 @@ export const PROJECTS: ProjectDetailType[] = [
     links: {
       github: "https://github.com/Haeksim/Haeksim_Noonsongi",
       demoVideo: "https://youtu.be/WzeuTtp_xtg",
+      notion: "44020e9e-d98f-8067-b7e7-d9e94aa64fd9",
     },
     skills: ["React", "Gemini API"],
     projectImage: "/images/projects/haeksim.png",
@@ -105,6 +110,7 @@ export const PROJECTS: ProjectDetailType[] = [
       github: "https://github.com/quothraven1122/javascript-snake-game",
       publishLink: "https://javascript-snake-game-snake.vercel.app/",
       blog: "https://capprojectfactory.tistory.com/82",
+      notion: "44020e9e-d98f-805d-b950-d17ceaf4dd6f",
     },
     skills: ["React", "Express", "Websocket"],
     projectImage: "/images/projects/snake.png",

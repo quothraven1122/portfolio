@@ -2,7 +2,11 @@ import Image from "next/image";
 import { cn } from "@/libraries/cn";
 import { Tag, TagGroup, ActiveTag, WebsiteTag } from "../Tag";
 import { ContentType } from "@/constants/education";
-import { ProjectDetailType, ProjectLinkKey } from "@/constants/projects";
+import {
+  ProjectDetailType,
+  ProjectLinkKey,
+  ProjectLinkType,
+} from "@/constants/projects";
 import { useModal } from "@/stores";
 
 type SectionBlockType = {
@@ -145,9 +149,14 @@ export function ProjectBlock({
   projectImage,
 }: ProjectDetailType) {
   const openModal = useModal((state) => state.openModal);
+  const handleClick = (links: ProjectLinkType) => {
+    openModal(links.notion);
+  };
   return (
     <div
-      onClick={openModal}
+      onClick={() => {
+        handleClick(links);
+      }}
       className="flex flex-col overflow-hidden rounded-[20px] shadow-sm transition-all cursor-pointer hover:shadow-lg md:flex-row"
     >
       {/*프로젝트 이미지*/}
@@ -182,11 +191,11 @@ export function ProjectBlock({
         </div>
         <TagGroup title="사용 역량" data={skills} />
         <div className="flex mt-5 gap-1">
-          {(Object.entries(links) as [ProjectLinkKey, string][]).map(
-            ([key, value]) => (
+          {(Object.entries(links) as [ProjectLinkKey, string][])
+            .filter(([key]) => key !== "notion")
+            .map(([key, value]) => (
               <WebsiteTag key={key} type={key} link={value} />
-            ),
-          )}
+            ))}
         </div>
       </div>
     </div>
