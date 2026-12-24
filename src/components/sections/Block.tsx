@@ -7,7 +7,7 @@ import {
   ProjectLinkKey,
   ProjectLinkType,
 } from "@/constants/projects";
-import { useModal } from "@/stores";
+import { useProjectDetailModal } from "@/stores";
 
 type SectionBlockType = {
   id?: string;
@@ -148,7 +148,7 @@ export function ProjectBlock({
   skills,
   projectImage,
 }: ProjectDetailType) {
-  const openModal = useModal((state) => state.openModal);
+  const openModal = useProjectDetailModal((state) => state.openModal);
   const handleClick = (links: ProjectLinkType) => {
     openModal(links.notion);
   };

@@ -1,13 +1,13 @@
 "use client";
 
 import { useEffect } from "react";
-import { useModal } from "@/stores";
+import { useProjectDetailModal } from "@/stores";
 import { XIcon, NotionContent } from "@/components";
 
 export default function ProjectDetailModal() {
-  const isOpen = useModal((state) => state.isOpen);
-  const closeModal = useModal((state) => state.closeModal);
-  const notionPageId = useModal((state) => state.notionPageId);
+  const isOpen = useProjectDetailModal((state) => state.isOpen);
+  const closeModal = useProjectDetailModal((state) => state.closeModal);
+  const notionPageId = useProjectDetailModal((state) => state.notionPageId);
 
   useEffect(() => {
     if (!isOpen) return;
