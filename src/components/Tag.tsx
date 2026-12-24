@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { cn } from "@/libraries/cn";
-import { ProjectLinkType, ProjectLinkKey } from "@/constants/projects";
+import { ProjectLinkKey } from "@/constants/projects";
 
 type TagType = {
   text: string;
@@ -36,13 +36,14 @@ export function ActiveTag({ isActive }: { isActive: boolean }) {
   );
 }
 
-const LINK_TYPE: Record<ProjectLinkKey, string> = {
+export type WebsiteTagType = Exclude<ProjectLinkKey, "notion">;
+const LINK_TYPE: Record<WebsiteTagType, string> = {
   github: "Github",
   publishLink: "Link",
   demoVideo: "Video",
   blog: "Blog",
 };
-const ICON_TYPE: Record<ProjectLinkKey, string> = {
+const ICON_TYPE: Record<WebsiteTagType, string> = {
   github: "/icons/github.svg",
   publishLink: "/icons/link.svg",
   demoVideo: "/icons/video.svg",
@@ -52,7 +53,7 @@ export function WebsiteTag({
   type,
   link,
 }: {
-  type: keyof ProjectLinkType;
+  type: WebsiteTagType;
   link: string;
 }) {
   return (

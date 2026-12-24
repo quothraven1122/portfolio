@@ -1,6 +1,12 @@
 import Image from "next/image";
 import { cn } from "@/libraries/cn";
-import { Tag, TagGroup, ActiveTag, WebsiteTag } from "../Tag";
+import {
+  Tag,
+  TagGroup,
+  ActiveTag,
+  WebsiteTag,
+  type WebsiteTagType,
+} from "../Tag";
 import { ContentType } from "@/constants/education";
 import {
   ProjectDetailType,
@@ -192,7 +198,10 @@ export function ProjectBlock({
         <TagGroup title="사용 역량" data={skills} />
         <div className="flex mt-5 gap-1">
           {(Object.entries(links) as [ProjectLinkKey, string][])
-            .filter(([key]) => key !== "notion")
+            .filter(
+              (entry): entry is [WebsiteTagType, string] =>
+                entry[0] !== "notion",
+            )
             .map(([key, value]) => (
               <WebsiteTag key={key} type={key} link={value} />
             ))}
