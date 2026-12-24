@@ -3,6 +3,7 @@
 import { useEffect } from "react";
 import { useProjectDetailModal } from "@/stores";
 import { XIcon, NotionContent } from "@/components";
+import { cn } from "@/libraries/cn";
 
 export default function ProjectDetailModal() {
   const isOpen = useProjectDetailModal((state) => state.isOpen);
@@ -21,8 +22,8 @@ export default function ProjectDetailModal() {
   if (!isOpen || !notionPageId) return null;
 
   return (
-    <div className="w-screen h-screen fixed z-[100] bg-primary-600/50">
-      <div className="relative mx-auto min-h-screen bg-white px-15 py-15 lg:rounded-[20px] lg:mt-5 lg:w-[80%] animate-slide-up">
+    <div className="fixed inset-0 w-screen h-screen z-[100] bg-primary-600/50">
+      <div className="h-full relative mx-auto flex flex-col overflow-hidden bg-white px-15 py-15 lg:w-[80%] lg:rounded-t-[20px] lg:mt-5 animate-slide-up">
         <XIcon
           size={25}
           onClick={closeModal}

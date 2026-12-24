@@ -47,7 +47,7 @@ export default function NotionContent({ pageId }: NotionContentProps) {
   if (!data) return null;
 
   return (
-    <article className="mx-auto w-full">
+    <article className="mx-auto min-h-0 w-full flex-1 overflow-y-auto pb-15">
       <h1 className="mb-8 text-4xl font-bold">{data.title}</h1>
 
       {data.blocks.map((block) => (

@@ -56,6 +56,21 @@ body {
   font-family: var(--font-sans);
 }
 
+/* Hide scrollbar globally */
+html,
+body {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+*::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
 /* Ripple animation */
 @keyframes ripple {
   0% {
